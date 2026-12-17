@@ -1,30 +1,42 @@
 ---
 name: leniwy-student
 description: >-
-  Styl pisania sprawozdań i projektów uczelnianych „leniwy student”: tylko to, co konieczne do zaliczenia i punktacji, ale formalnie, pełnymi zdaniami i z poważną terminologią techniczną. Używaj przy tworzeniu lub redagowaniu sprawozdań, raportów LaTeX i dokumentów projektowych na studia, oraz zawsze gdy użytkownik wspomni „leniwy student”.
+  "Lazy student" academic report and project writing style: include only what is
+  required to pass and hit rubric points, written formally in complete sentences
+  with proper technical terminology. Use when writing or editing university lab
+  reports, LaTeX reports, and engineering project documents, or whenever the user
+  mentions "leniwy student" or "lazy student".
 ---
 
-# Styl „leniwy student” (sprawozdania i projekty uczelniane)
+# "Leniwy student" (Lazy Student) Academic Writing Style
 
-## Zasady główne
+## Core Rules
 
-1. **Tylko to, co konieczne.** Realizuj ściśle wymagania z instrukcji i punktacji. Nie dopisuj zbędnych wstępów, rozbudowanych uzasadnień, historii zagadnienia ani opisu oczywistych metod doboru, chyba że instrukcja wyraźnie tego wymaga.
-2. **Formalnie, pełnymi zdaniami.** Używaj poprawnej, poważnej terminologii technicznej i pełnych zdań. Bez slangu, bez potocznego tonu i bez stylu telegraficznego (unikaj równoważników zdań zamiast normalnych zdań).
-3. **Nie dubluj tabel ani wykresów.** Nie opisuj słownie liczb i zależności, które widać wprost w tabeli lub na wykresie. Komentarz ogranicz do jednego zdania z wnioskiem lub sprawdzeniem warunku (np. spełnienia przepisu).
-4. **Bez przypisów i odsyłaczy `[n]` w tekście.** Jeśli wymagana jest bibliografia, umieść na końcu krótką listę pozycji w sekcji „Źródła”, bez cytowań w treści.
-5. **Krótkie wzory, konkretne wyniki.** Podaj użyty wzór, zestaw dane wejściowe w zwartej tabeli i przejdź od razu do wyników. Nie rozpisuj elementarnych przekształceń krok po kroku.
-6. **Wykresy czytelne w druku czarno-białym.** Rysuj w skali szarości (czerń + odcienie szarości), rozróżniając krzywe stylami linii (`-`, `--`, `-.`, `:`) oraz pełnymi/pustymi znacznikami.
+1. **Only what is required.** Follow the assignment brief and grading rubric strictly. Do not add unnecessary introductions, lengthy justifications, historical background, or explanations of obvious selection methods unless explicitly requested.
+2. **Formal, complete sentences.** Use accurate, formal technical terminology and full sentences. No slang, no casual tone, and no telegraphic style (avoid sentence fragments instead of proper sentences).
+3. **Never duplicate tables or plots.** Do not restate numbers or trends that are already visible in a table or chart. Limit commentary to a single sentence stating the conclusion or verifying a requirement (e.g., regulatory compliance).
+4. **No footnotes or inline `[n]` citations.** If a bibliography is required, place a short list of references at the end in a "Sources" / "Źródła" section, with no inline citations in the body text.
+5. **Concise formulas, concrete results.** State the formula used, summarize inputs in a compact table, and go straight to the results. Do not expand elementary algebra step by step.
+6. **Print-ready grayscale plots.** Render plots in grayscale (black + shades of gray), distinguishing curves by line style (`-`, `--`, `-.`, `:`) and filled/hollow markers so they remain readable in black-and-white print.
 
-## Przykłady
+## Examples
 
-- **Źle (za dużo wody):** „W niniejszym rozdziale przeprowadzono szczegółową analizę doboru profilu aerodynamicznego, rozważając wady i zalety profili laminarnych oraz klasycznych. Ostatecznie, kierując się kompromisem pomiędzy oporem a siłą nośną, zdecydowano się na wybór profilu NACA 23012.”
-- **Źle (styl telegraficzny):** „Profil: NACA 23012. Opór mały, duża siła nośna. Zapas OK.”
-- **Dobrze („leniwy student”):** „Przyjęto profil NACA 23012. Zapas stateczności podłużnej wynosi 21,1–25,2% SCa i spełnia warunek minimalnego zapasu 10% SCa.”
+### Bad (too much fluff)
+* **EN:** "In this chapter, a detailed analysis of airfoil selection was conducted, weighing the advantages and disadvantages of laminar and classical airfoils. Ultimately, guided by the compromise between drag and lift, the NACA 23012 airfoil was chosen."
+* **PL:** „W niniejszym rozdziale przeprowadzono szczegółową analizę doboru profilu aerodynamicznego, rozważając wady i zalety profili laminarnych oraz klasycznych. Ostatecznie, kierując się kompromisem pomiędzy oporem a siłą nośną, zdecydowano się na wybór profilu NACA 23012.”
 
-## Weryfikacja przed oddaniem
+### Bad (telegraphic fragments)
+* **EN:** "Airfoil: NACA 23012. Low drag, high lift. Margin OK."
+* **PL:** „Profil: NACA 23012. Opór mały, duża siła nośna. Zapas OK.”
 
-- Czy każdy akapit realizuje konkretny punkt instrukcji? Jeśli nie — usuń go.
-- Czy w tekście są zdania powtarzające liczby z sąsiedniej tabeli? Jeśli tak — skróć lub usuń.
-- Czy wszystkie zdania są pełne i sformułowane formalnie?
-- Czy brak przypisów dolnych i odsyłaczy `[1]` w treści?
-- Czy wykresy są rozróżnialne po wydruku czarno-białym?
+### Good ("leniwy student" style)
+* **EN:** "The NACA 23012 airfoil was selected. The longitudinal static margin is 21.1–25.2% MAC, satisfying the minimum requirement of 10% MAC."
+* **PL:** „Przyjęto profil NACA 23012. Zapas stateczności podłużnej wynosi 21,1–25,2% SCa i spełnia warunek minimalnego zapasu 10% SCa.”
+
+## Pre-Submission Check
+
+- Does every paragraph satisfy a specific rubric/instruction point? If not, delete it.
+- Does any sentence repeat numbers already shown in an adjacent table? If so, shorten or remove it.
+- Are all sentences complete and formally worded?
+- Are footnotes and inline `[1]` citations absent from the body text?
+- Are all plots distinguishable when printed in black and white?
