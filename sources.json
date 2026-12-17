@@ -1,0 +1,58 @@
+{
+  "sources": [
+    {
+      "name": "KiStack (KiCad)",
+      "repo": "https://github.com/BackplaneWorks/kistack.git",
+      "branch": "main",
+      "skills_dir": "skills",
+      "skills": [
+        "bom",
+        "export",
+        "footprint",
+        "gerbers",
+        "layout",
+        "layout-placement",
+        "panelize",
+        "pcb",
+        "pcb-product-render",
+        "schematic",
+        "symbol"
+      ]
+    },
+    {
+      "name": "FreeCAD Skills",
+      "repo": "https://github.com/glotoff/freecad-skills.git",
+      "branch": "main",
+      "skills_dir": "skills",
+      "skills": [
+        "freecad-user",
+        "freecad-power-user",
+        "freecad-developer"
+      ]
+    },
+    {
+      "name": "OpenFOAM Claude Suite",
+      "repo": "https://github.com/swtbkim/openfoam-claude-suite.git",
+      "branch": "main",
+      "skills_dir": "skills",
+      "skills": [
+        "of-setup",
+        "of-sim",
+        "of-post",
+        "of-doctor"
+      ]
+    },
+    {
+      "name": "i-have-adhd",
+      "repo": "https://github.com/ayghri/i-have-adhd.git",
+      "branch": "main",
+      "skills_dir": "skills",
+      "skills": [
+        "i-have-adhd"
+      ]
+    }
+  ],
+  "local": [
+    "leniwy-student"
+  ]
+}
