@@ -27,5 +27,5 @@ All upstream metadata lives in `sources.json`.
   ```
 * **Install from GitHub** (once pushed):
   ```sh
-  npx skills add <your-github-username>/agent-skills
+  npx skills add wiktorleyko/agent-skills
   ```
